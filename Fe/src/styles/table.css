@@ -1,0 +1,4 @@
+.inventory-table{ width:100%; border-collapse:collapse; background:var(--card); box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+.inventory-table th, .inventory-table td{ padding:12px 8px; border-bottom:1px solid var(--border); text-align:left; }
+.inventory-table thead th{ background:transparent; color:var(--muted); font-weight:600; }
+.cell-image img{ width:48px; height:48px; object-fit:cover; border-radius:6px; }

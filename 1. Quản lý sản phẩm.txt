@@ -1,0 +1,47 @@
+1. Quản lý sản phẩm
+
+Thêm/sửa/xóa sản phẩm
+
+Nhóm sản phẩm (gậy, găng, lơ…)
+
+Tìm kiếm, lọc theo danh mục
+
+2. Nhập kho
+
+Tạo phiếu nhập
+
+Chọn supplier
+
+Nhập nhiều sản phẩm
+
+Giá nhập, số lượng
+
+Cập nhật tồn kho
+
+3. Xuất kho
+
+Xuất bán
+
+Xuất nội bộ
+
+Trả hàng
+
+Cập nhật giảm tồn kho
+
+4. Quản lý tồn
+
+Xem tồn theo sản phẩm
+
+Cảnh báo hàng sắp hết
+
+Lịch sử nhập/xuất
+
+5. Quản lý nhà cung cấp
+
+Thông tin supplier
+
+Lịch sử nhập từ mỗi nhà cung cấp
+
+6. Quản lý khách hàng
+
+Nếu bán lẻ

@@ -1,0 +1,15 @@
+:root{
+  --bg: #F9FAFB;
+  --sidebar: #0F172A;
+  --header: #0F172A;
+  --primary: #3B82F6;
+  --muted: #475569;
+  --card: #FFFFFF;
+  --border: #CBD5E1;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: var(--header);
+}
